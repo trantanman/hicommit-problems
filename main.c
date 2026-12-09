@@ -1,9 +1,9 @@
 #include <stdio.h>
 
 int main() {
-  float Kwh; dongia1,dongia2,dongia3,dongia4,dongia5,dongia6;tongtien;
+  float Kwh; dongia1 ; dongia2 ; dongia3 ; dongia4 ; dongia5 ; dongia6 ; tongtien;
   printf("nhap so Kwh:");
-  scanf("%f,&kwh");
+  scanf("%f,&Kwh");
 
   dongia1 =1678;
   dongia2 =1734;
@@ -23,7 +23,7 @@ int main() {
     }else if (Kwh <=400){
       tongtien = 50 * dongia1 + (Kwh-50) * dongia2 + (Kwh-100)* dongia3 + (Kwh-200)* dongia4 +(Kwh-300)* dongia5 ;
     }else {
-      tongtien = 50 * dongia1 + (Kwh-50) * dongia2 + (Kwh-100)* dongia3 + (Kwh-200)* dongia4 +(Kwh-300)* dongia5 + (kwh-400)* dongia6 ;
+      tongtien = 50 * dongia1 + (Kwh-50) * dongia2 + (Kwh-100)* dongia3 + (Kwh-200)* dongia4 +(Kwh-300)* dongia5 + (Kwh-400)* dongia6 ;
     }
     printf("tong tien la: %fdong",tongtien);
   return 0;
