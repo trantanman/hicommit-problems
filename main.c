@@ -1,29 +1,22 @@
 #include <stdio.h>
 
 int main() {
-  float Kwh; dongia1 ; dongia2 ; dongia3 ; dongia4 ; dongia5 ; dongia6 ; tongtien;
+  float Kwh , tongtien;
   printf("nhap so Kwh:");
   scanf("%f,&Kwh");
 
-  dongia1 =1678;
-  dongia2 =1734;
-  dongia3 =2014;
-  dongia4 =2536;
-  dongia5 =2834;
-  dongia6 =2927;
-
     if (Kwh <=50) {
-      tongtien = Kwh * dongia1;
+      tongtien = Kwh * 1678;
     }else if (Kwh <=100){
-      tongtien = 50 * dongia1 + (Kwh-50) * dongia2 ;
+      tongtien = 50 * 1678 + (Kwh-50) * 1734 ;
     }else if (Kwh <=200){
-      tongtien = 50 * dongia1 + (Kwh-50) * dongia2 + (Kwh-100) * dongia3 ;
+      tongtien = 50 * 1678 + (Kwh-50) * 1734 + (Kwh-100) * 2014 ;
     }else if (Kwh <=300){
-      tongtien = 50 * dongia1 + (Kwh-50) * dongia2 + (Kwh-100)* dongia3 + (Kwh-200)* dongia4 ;
+      tongtien = 50 * 1678 + (Kwh-50) * 1734 + (Kwh-100)* 2014 + (Kwh-200)* 2536 ;
     }else if (Kwh <=400){
-      tongtien = 50 * dongia1 + (Kwh-50) * dongia2 + (Kwh-100)* dongia3 + (Kwh-200)* dongia4 +(Kwh-300)* dongia5 ;
+      tongtien = 50 * 1678 + (Kwh-50) * 1734 + (Kwh-100)* 2014 + (Kwh-200)* 2536 +(Kwh-300)* 2834 ;
     }else {
-      tongtien = 50 * dongia1 + (Kwh-50) * dongia2 + (Kwh-100)* dongia3 + (Kwh-200)* dongia4 +(Kwh-300)* dongia5 + (Kwh-400)* dongia6 ;
+      tongtien = 50 * 1678 + (Kwh-50) * 1734 + (Kwh-100)* 2014+ (Kwh-200)* 2536 +(Kwh-300)* 2834+ (Kwh-400)* 2927;
     }
     printf("tong tien la: %fdong",tongtien);
   return 0;
