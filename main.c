@@ -1,8 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  float Kwh , tongtien;
-  printf("nhap so Kwh:");
+  int Kwh , tongtien;
   scanf("%f,&Kwh");
 
     if (Kwh <=50) {
