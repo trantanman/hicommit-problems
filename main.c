@@ -11,7 +11,7 @@ int main() {
       }
     }
   }else if(m==1,3,5,7,8,10,12 && m<=31 || m==4,6,9,11 && m <=30){
-    if (m==2 && m<=28){
+    else if (m==2 && m<=28){
       printf("VALID");}
     }
   else {
