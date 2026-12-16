@@ -7,6 +7,6 @@ int main() {
     for (int i = 1; i <= n; i++)
     p = p + i;
   }
-  printf ("%11d" , p);
+  printf ("%d" , p);
   return 0;
 }
