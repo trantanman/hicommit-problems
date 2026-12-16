@@ -2,7 +2,7 @@
 
 int main() {
   int n,x;
-  int d = 0, a = 0. k = 0 
+  int d = 0, a = 0. k = 0;
   if (scanf("%d",&n) != 1){
     return 0;
   }
@@ -16,6 +16,6 @@ int main() {
       k++;
     }
   }
-  printf ("%d %d %d\n", d , a , k);
+  printf ("%d %d %d\n", d , a , K);
   return 0;
 }
