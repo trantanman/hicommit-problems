@@ -1,14 +1,12 @@
 #include <stdio.h>
 
 int main() {
-  int i;
-  long long n;
-  int count = 0;
-  scanf("%d",&n);
-  if (i<0){
-    return 0;
-  }for (i=0 ; i <= n ; i++){
-    count x/10 ;
-  } printf ("%d", &n);
+  int n , dem = 0;
+  scanf ("%d", &n);
+  do {
+    dem++;
+    n = n/10;
+  }while (n>0);
+  printf ("%d", dem);
   return 0;
 }
