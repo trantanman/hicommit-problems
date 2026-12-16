@@ -8,7 +8,7 @@ int main() {
   if (i<0){
     return 0;
   }for (i=0 ; i <= n ; i++){
-    count += i;
+    count x/10 ;
   } printf ("%d", &n);
   return 0;
 }
