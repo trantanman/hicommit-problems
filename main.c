@@ -1,12 +1,12 @@
 #include <stdio.h>
 
 int main() {
-  int i , n , tong = 0;
-  scanf ("%d", &n);
-  do {
-    n = n/(10+i);
-    tong = n + i;
-  }while (n>0);
-  printf ("%d", tong);
+  int n;
+  if (scanf ("%d", &n) != 1);
+  int s = 0;
+    while (n>0) {
+    s += n%10;
+    n /= 10;
+  printf ("%d",s , n);
   return 0;
 }
