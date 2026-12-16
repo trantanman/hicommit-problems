@@ -16,6 +16,6 @@ int main() {
       k++;
     }
   }
-  printf ("%d %d %d\n", d , a , K)
+  printf ("%d %d %d\n", d , a , k);
   return 0;
 }
