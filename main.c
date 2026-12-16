@@ -5,8 +5,8 @@ int main() {
   int s = 0;
   if (scanf ("%d",&n) == 1);
   for (int i = 1; i <= n; i++) {
-    s += i + 1
+    s += i
   }
-  printf ("%d", s)
+  printf ("%d", s);
   return 0;
 }
