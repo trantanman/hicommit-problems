@@ -8,6 +8,6 @@ int main() {
     a = b;
     b = r;
   }
-  printf ("%d", AA)
+  printf ("%d", a)
   return 0;
 }
