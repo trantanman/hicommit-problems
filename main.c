@@ -1,11 +1,12 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  int i , n , tong = 0;
+  scanf ("%d", &n);
+  do {
+    n = n/10;
+    tong = n + i;
+  }while (n>0);
+  printf ("%d", tong);
+  return 0;
 }
